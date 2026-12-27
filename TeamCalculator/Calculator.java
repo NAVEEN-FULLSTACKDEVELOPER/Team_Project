@@ -4,6 +4,7 @@ public class Calculator {
         int b = 10;
         System.out.println("Addition: " + (a + b));
         System.out.println("Substraction: " + (a - b));
+        System.out.println("sanjayyyyyy");
 
     }
 }
